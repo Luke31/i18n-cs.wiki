@@ -12,21 +12,21 @@ Following resources are used for internationalzation:
 
 1. Set project as localizable
 
-	![Set localizable](tutorial_img/1_enablei18n.png)
+	![Set localizable](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/1_enablei18n.png)
 
 2. Open Form to translate
 
-	![Form to translate](tutorial_img/1_formDefaultLanguage.png)
+	![Form to translate](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/1_formDefaultLanguage.png)
 
 3. Change Property Language of Form to English
 
 	**Hint:** Always use _English_ and not a specific English locale such as _English (United States)_
 
-	![Form in English](tutorial_img/1_formEnglish.png)
+	![Form in English](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/1_formEnglish.png)
 
 4. Set Text of desired Element (e.g. Button) to translated to new Text.
 
-	![Form in English with English text](tutorial_img/1_formEnglishTextEdited.png)
+	![Form in English with English text](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/1_formEnglishTextEdited.png)
 
 ### Localizable Error-message and dialog-boxes (Project resources)
 
@@ -36,15 +36,15 @@ This part is also applicable to simple Console-applications
 
 	**Hint:** This file is the fallback for the current default language (Japanese), so the text in this file should be Japanese.
 
-	![New Project resources](tutorial_img/2_projectResourceName.png)
+	![New Project resources](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/2_projectResourceName.png)
 	
 2. Enter a new string with a default Japanese text.
 
-	![Japanese Text](tutorial_img/2_projectResJp.png) -> 
+	![Japanese Text](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/2_projectResJp.png) -> 
 
 3. Repeat step 1 and 2 with a new file named _WinFormStrings.en.resx_
 
-	![Japanese Text](tutorial_img/2_projectResEn.png)
+	![Japanese Text](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/2_projectResEn.png)
 
 4. To access the manually added resources (e.g. on a button-click) use the following code:
 
