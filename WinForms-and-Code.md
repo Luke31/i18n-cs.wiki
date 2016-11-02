@@ -12,7 +12,7 @@ Following resources are used for internationalzation:
 
 1. Set project as localizable
 
-	![Set localizable](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/1_enablei18n.png)
+	![Set localizable](https://github.com/Luke31/i18n-cs/tree/master/tutorial_img/1_enablei18n.png?raw=true)
 
 2. Open Form to translate
 
