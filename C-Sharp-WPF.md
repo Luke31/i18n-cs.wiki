@@ -41,15 +41,15 @@ Perform the following steps:
                    />
 		</Window>
 	
-## Images
+**Images:**
 
-Images don't work out of the box from resourc-files. You need to add a Converter for Bitmap to an Image source:
+Images don't work out of the box from resource-files. You need to add a Converter for Bitmap to an Image source:
 
 1. Add a Bitmap extension Method, see in project: _WPFSimpleResources.Extensions.BitmapExtension_
 
 2. Add a converter, see in project: _WPFSimpleResources.Converters.BitmapImageConverter_
 
-3. in your XAML set following lines to use the converter in your Image Source:
+3. In your XAML set following lines to use the converter in your Image Source:
 
 		<Window>
 			<Window.Resources>
