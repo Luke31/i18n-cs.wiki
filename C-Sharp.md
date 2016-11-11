@@ -1,11 +1,11 @@
-## C# Application's default culture
+## Application's default culture
 To define the application's default culture (In this case English), the _NeutralResourcesLanguageAttribute_ AssemblyInfo must be set:
 
 **Hint:** Always use _English_ and not a specific English locale such as _English (United States)_
 
 ![AssemblyInfo Default Culture](tutorial_img/AssemblyInfo_NeutralResourcesLanguageAttribute.png)
 
-## C# WinForms
+## WinForms
 
 *Example Project: WinForms*
 
@@ -72,13 +72,13 @@ This part is also applicable to simple Console-applications
 For this, only a new Resources file for the additional language Japanese must be added: _Resources.ja.resx_.
 However, this approach results that ALL strings will be in one file and can't be distinguished. So separated Resources-files are strongly recommended!
 	
-## C# Code
+## Code
 
 *Example Project: CodeDefaultEnglish*
 
 See WinForms -> Localizable Error-message and dialog-boxes (Project resources)
 
-## C# Fallback to Satellite Assembly
+## Fallback to Satellite Assembly
 Usually the application fallback is the main assembly if the requested UI Culture cannot be found. 
 However, if another culture should be used as a fallback, you may do so by defining a satellite assembly for fallback:
 
@@ -94,7 +94,7 @@ There are various combinations of default language and satellite languages (The 
 * **CodeDefaultJapanese** - Default language is Japanese, Satellite English -> Fallback will be Japanese (e.g. German user)
 * **CodeJapaneseDefaultSatelliteEn** - Default language is Japanese, Satellite English AND Japanese -> Ultimate Fallback on English -> Fallback will be English
 
-## C# WPF
+## WPF
 
 This Tutorial is NOT based on Microsofts MSDN Tutorial [WPF Globalization and Localization Overview](https://msdn.microsoft.com/en-us/library/ms788718(v=vs.110).aspx)
 
@@ -189,12 +189,12 @@ If you'd like to have runtime translations, but WPFLocalizationExtensionLibrary 
 
 
 	
-## C# Translate resource files
+## Translate resource files
 Potentially useful tool for translating resource files:
 
 Zeta Resource Editor (https://www.zeta-resource-editor.com/index.html)
 
-## C# Tree-View of resource-files with language
+## Tree-View of resource-files with language
 How to get a treeview of culture-specific resources
 
 Unload the project
