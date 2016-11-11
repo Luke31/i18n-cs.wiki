@@ -94,7 +94,7 @@ Following steps have been taken in the example-project to achieve this translati
 		
 
 	
-##C#-part	
+##C-Sharp-Part
 The C#-part is not described in this tutorial, see the _IronPythonCsharp_-Project for how to execute the IronPython-Assembly from C#.
 
 ##Python to C-Sharp
