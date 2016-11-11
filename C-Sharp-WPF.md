@@ -34,11 +34,13 @@ Perform the following steps:
 
 		<Window
 			xmlns:loc="clr-namespace:WPFSimpleResources.Loc">
-			<TextBlock x:Uid="TextBlock_1" 
-                   VerticalAlignment="Top"
-                   HorizontalAlignment="Left"
-                   Text="{x:Static loc:LocResources.helloWorld}" 
-                   />
+			<Grid ...>
+				<TextBlock x:Uid="TextBlock_1" 
+					   VerticalAlignment="Top"
+					   HorizontalAlignment="Left"
+					   Text="{x:Static loc:LocResources.helloWorld}" 
+					   />
+			</Grid>
 		</Window>
 	
 **Images:**
@@ -55,12 +57,13 @@ Images don't work out of the box from resource-files. You need to add a Converte
 			<Window.Resources>
 				<converters:BitmapImageConverter x:Key="ImageConverter" />
 			</Window.Resources>
-			<Image x:Uid="Image_1" Source="{Binding Source={x:Static loc:LocResources.img}, 
-            Converter={StaticResource ImageConverter}}" 
-                   VerticalAlignment="Top" 
-                   HorizontalAlignment="Right" 
-                   Stretch="None"></Image>
-			<!-- Some controls -->
+			<Grid ...>
+				<Image x:Uid="Image_1" Source="{Binding Source={x:Static loc:LocResources.img}, 
+				Converter={StaticResource ImageConverter}}" 
+					   VerticalAlignment="Top" 
+					   HorizontalAlignment="Right" 
+					   Stretch="None"></Image>
+			</Grid>
 		</Window>
 	
 
