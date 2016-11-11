@@ -1,0 +1,1 @@
+##WiX Toolset v3.10.3 (.msi installer)
