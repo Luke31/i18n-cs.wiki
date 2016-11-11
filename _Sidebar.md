@@ -4,7 +4,7 @@
     * [Code](C-Sharp#code)
     * [Fallback Satellite Assembly](C-Sharp#fallback-to-satellite-assembly)
     * [WPF](C-Sharp#wpf)
-    * [Translate resource files Tool](C-Sharp#translate-resource-files)
+    * [Translate resources Tool](C-Sharp#translate-resource-files)
     * [Tree-View of resource-files](C-Sharp#tree-view-of-resource-files-with-language)
 * [Visual Cpp](Visual Cpp)
 * [IronPython](IronPython)
