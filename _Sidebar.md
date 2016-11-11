@@ -7,7 +7,7 @@
         * [Intro](C-Sharp-WPF#intro)
 	    * [LocalizationExtension](C-Sharp-WPF#wpf-with-wpflocalizationextension)
 	    * [Only resource-files](C-Sharp-WPF#wpf-with-only-resources)
-	    * [Cust. MarkupExtension](C-Sharp-WPF#wpf-with-custom-markupextension)
+	    * [Cust MarkupExtension](C-Sharp-WPF#wpf-with-custom-markupextension)
         * [Additional info](C-Sharp-WPF#additional-helpful-features)
     * [Translate resources Tool](C-Sharp#translate-resource-files)
     * [Tree-View of resource-files](C-Sharp#tree-view-of-resource-files-with-language)
