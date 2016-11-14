@@ -1,1 +1,1 @@
-Gettext
+*Example Project: CppGettext*

@@ -15,6 +15,7 @@
     * [Intro](WiX#wix-toolset-v3103-msi-installer)
     * [FAQ](WiX#faq)
 * [Visual Cpp](Visual Cpp)
+* [Visual Cpp Gettext](Visual Cpp Gettext)
 * [IronPython](IronPython)
     * [Intro](IronPython#intro)
     * [Python-Part](IronPython#python-part)
