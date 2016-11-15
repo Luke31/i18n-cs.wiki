@@ -52,6 +52,10 @@ Following steps must be taken to create a Visual C++ project using GNU gettext:
 3. To your .cpp-file you wish to translate set:
 
 	(See _CppGettext.cpp_)
+	
+		#include <iostream>
+		#include <io.h> //for setting outputmode UNICODE
+		#include <fcntl.h> //contains _O_U16TEXT
 
 		// Get gettext(), textdomain(), bindtextdomain() declaration.
 		#include "libintl.h"
@@ -71,8 +75,6 @@ Following steps must be taken to create a Visual C++ project using GNU gettext:
 			return wstrTo;
 		}
 		
-		...
-		
 		int wmain(int argc, wchar_t* argv[])
 		{
 			//Set output Unicode without BOM
@@ -90,6 +92,7 @@ Following steps must be taken to create a Visual C++ project using GNU gettext:
 			bindtextdomain("cppgettext", "locale");
 
 			std::wcout << stow(_("Hello world")) << std::endl;
+		}
 		
 4. Open Poedit and save a new .po file under: $(ProjectDir)/External/locale/ja/LC_MESSAGES/cppgettext.po
 
