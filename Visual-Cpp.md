@@ -2,6 +2,8 @@
 
 Basic for localization in Visual C++ are resources in .dll or .exe [Implementing Globalization / Multilingual feature in win32 API application](http://stackoverflow.com/a/1654791/2003325)
 
+**Hint:** an alternative is using the GNU gettext library, see the other sample: [Visual Cpp Gettext](Visual Cpp Gettext)
+
 Each resource contains a language identifier. The same resource with the same name may exist with different languages.
 To access these resources the Windows SDK LoadString, LoadBitmap etc. may be used.
 	
