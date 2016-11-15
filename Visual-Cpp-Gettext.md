@@ -42,7 +42,7 @@ Following steps must be taken to create a Visual C++ project using GNU gettext:
 
 	* C/C++ -> General -> Output Directory -> Set to $(ProjectDir)$(Configuration) (Not needed, but convenient for this tutorial)
 	* C/C++ -> General -> Additional Include Directories -> Add _include_-folder (**-I** Compiler Parameter)
-	* C/C++ -> Code Generation -> Runtime Library -> Set to /MD or /MDd for debug (However in /MT and /MTd also seem to work and are used in example-project for easier distribution of .exe)
+	* C/C++ -> Code Generation -> Runtime Library -> Set to /MD or /MDd for debug (However /MT and /MTd also seem to work and are used in example-project for easier distribution of .exe)
 	* Linker -> General -> Additional Library Directories -> Add _lib_-folder
 	* Linker -> Input -> Additional Dependencies -> Add _intl.lib_-files (**-L** Linker Parameter)
 	* Build-Events -> Post-Build Event -> Set Command Line 
@@ -96,7 +96,7 @@ Following steps must be taken to create a Visual C++ project using GNU gettext:
 		
 4. Open Poedit and save a new .po file under: $(ProjectDir)/External/locale/ja/LC_MESSAGES/cppgettext.po
 
-5. In Poedit: 
+5. In Poedit with cppgettext.po opened: 
 
 	* Catalogue -> Properties -> Sources keywords -> Add new keyword underscore _
 	* Catalogue -> Properties -> Sources paths -> Paths -> Add files... -> CppGettext.cpp (Your cpp-file)
