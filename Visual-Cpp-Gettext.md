@@ -1,7 +1,5 @@
 *Example Project: CppGettext*
 
-[How to use GNU gettext with MS Visual C++?](http://stackoverflow.com/a/1893994/2003325)
-
 ## Introduction
 
 Instead of using resoures, we may use the GNU gettext library for Visual C++ internationalization. Here are all the required elements for GNU gettext on Windows described: [GNU gettext on Windows - How do I compile, link and run a program that uses the gettext() function?](https://www.gnu.org/software/gettext/FAQ.html#windows_howto)
