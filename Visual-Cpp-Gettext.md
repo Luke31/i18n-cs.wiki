@@ -6,7 +6,7 @@
 
 Instead of using resoures, we may use the GNU gettext library for Visual C++ internationalization. Here are all the required elements for GNU gettext on Windows described: [GNU gettext on Windows - How do I compile, link and run a program that uses the gettext() function?](https://www.gnu.org/software/gettext/FAQ.html#windows_howto)
 
-**Hint:** The GNU gettext runtime is [LGPL](https://tldrlegal.com/license/gnu-lesser-general-public-license-v2.1-(lgpl-2.1)) (Source: [GNU Appendix C Licenses](https://www.gnu.org/software/gettext/manual/html_node/Licenses.html))
+**Hint:** The GNU gettext runtime is [LGPL](https://tldrlegal.com/license/gnu-lesser-general-public-license-v2.1-(lgpl-2.1)) (Source: [GNU Appendix C Licenses](https://www.gnu.org/software/gettext/manual/html_node/Licenses.html)).
 Any modification to the gettext runtime (not your code) must be open sourced.
 
 ## Required libraries and tools
@@ -21,7 +21,7 @@ Following steps must be taken to use GNU gettext with Visual C++:
 
 	Available in _gettext-runtime-dev_ (For example project the version gettext-runtime-dev_0.18.1.1-2_win32.zip from the [Gnome FTP](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/) is used)
 	
-3. To comfortably generate your UTF8 .po files from your C++ source code files you may use [Poedit](https://poedit.net/). This will also generate the required .mo files when saving a translation. Poedit is open source under the [MIT license](https://tldrlegal.com/search?q=MIT+License+%28Expat%29)
+3. To comfortably generate your UTF8 .po files from your C++ source code files you may use [Poedit](https://poedit.net/). This will also generate the required .mo files when saving a translation. Poedit is open source under the [MIT license](https://tldrlegal.com/license/mit-license)
 
 	* Alternatively, you may stick to the classic command-line approach. For this you need: _xgettext.exe_ and _msgfmt.exe_
 	
